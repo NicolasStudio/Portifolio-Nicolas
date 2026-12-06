@@ -23,9 +23,11 @@ const habilidadesData = {
     qa: [
         { icone: 'fa-solid fa-route', titulo: 'Cypress', descricao: 'Testes E2E e regressivos' },
         { icone: 'fa-solid fa-robot', titulo: 'Robot Framework', descricao: 'Automação de testes de interface e de API' },
+        { icone: 'fa-solid fa-masks-theater', titulo: 'Playwright', descricao: 'Testes E2E em aplicações web' },
         { icone: 'fa-solid fa-list-check', titulo: 'BDD (Gherkin)', descricao: 'Escrita de cenários de teste' },
         { icone: 'fa-solid fa-mobile-screen', titulo: 'Testes manuais', descricao: 'Desktop, mobile (Android/iOS) e tablets' },
         { icone: 'fa-solid fa-clipboard-check', titulo: 'Funcionais e não funcionais', descricao: 'Incluindo testes de compatibilidade' },
+        { icone: 'fa-solid fa-universal-access', titulo: 'Acessibilidade', descricao: 'Testes com leitor de tela (NVDA)' },
         { icone: 'fa-solid fa-bug', titulo: 'Gestão de defeitos', descricao: 'Registro de bugs e reporte de impedimentos' },
         { icone: 'fa-solid fa-id-card', titulo: 'Massa de dados', descricao: 'Gerador de Dados para testes de cadastro' }
     ],

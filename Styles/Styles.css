@@ -35,6 +35,8 @@
 }
 
 html {
+  /* corta o que passa da lateral (cards voando, brilhos) sem alargar a página no celular */
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--nav-h) + 16px);
 }
@@ -45,7 +47,7 @@ body {
   color: var(--text);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* textura de grade sutil no fundo */

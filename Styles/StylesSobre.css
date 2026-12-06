@@ -212,6 +212,8 @@ a.tl-card:hover { border-color: var(--accent); transform: translateX(6px); }
 
 .cert > i:first-child { color: var(--accent); font-size: 20px; width: 22px; text-align: center; }
 .cert span { flex: 1; }
+.cert small { display: block; margin-top: 2px; color: var(--text-3); font-size: 13px; font-weight: 400; }
+.certs + .certs-title { margin-top: 40px; }
 .cert .ext { color: var(--text-3); font-size: 13px; transition: color 0.25s ease; }
 
 .cert:hover { border-color: rgba(255, 106, 26, 0.45); background: var(--surface-2); }
