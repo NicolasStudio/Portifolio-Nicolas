@@ -211,7 +211,7 @@ h1, h2, h3, h4 {
   border-radius: 11px;
   background: var(--gradient);
   color: #160a02;
-  font-size: 17px;
+  font-size: 20px;
 }
 
 .logo span.dot { color: var(--accent); }

@@ -30,9 +30,18 @@
 }
 
 .projects-grid {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
+}
+
+@media (max-width: 1000px) {
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .projects-grid { grid-template-columns: 1fr; }
 }
 
 .project-card {
@@ -42,11 +51,10 @@
   background: var(--surface);
   border: 1px solid var(--border);
   overflow: hidden;
-  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+  transition: border-color 0.35s ease, box-shadow 0.35s ease;
 }
 
 .project-card:hover {
-  transform: translateY(-6px);
   border-color: rgba(255, 106, 26, 0.45);
   box-shadow: 0 30px 60px -30px rgba(255, 106, 26, 0.35);
 }
@@ -149,19 +157,10 @@
   margin-top: 48px;
 }
 
-@media (max-width: 1000px) {
-  .projects-grid { grid-template-columns: repeat(2, 1fr); }
-}
-
-@media (max-width: 640px) {
-  .projects-grid { grid-template-columns: 1fr; }
-}
-
 /* ---------- Card em destaque (linha inteira) ---------- */
-.project-wide {
-  grid-column: 1 / -1;
-  flex-direction: row;
-}
+.project-wide { grid-column: 1 / -1; flex-direction: row; }
+.project-wide:hover { transform: translateY(-6px); }
+.project-wide.reveal { transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.35s ease, box-shadow 0.35s ease; }
 
 .project-wide .project-thumb {
   flex: 0 0 55%;
@@ -171,6 +170,14 @@
 
 .project-wide .project-body { padding: 32px; }
 .project-wide .project-title { font-size: 28px; }
+
+/* cards que entram (e saem) voando conforme a rolagem; transform/opacity vêm do JS */
+.project-card.voa { will-change: transform, opacity; }
+
+@media (max-width: 1000px) {
+  .project-wide { flex-direction: column; }
+  .project-wide .project-thumb { flex: none; aspect-ratio: 16 / 10; min-height: 0; }
+}
 
 /* capa provisória enquanto não houver print */
 .thumb-placeholder {
@@ -193,8 +200,3 @@
 .project-card:hover .thumb-placeholder > i { transform: rotate(20deg) scale(1.08); }
 
 .thumb-placeholder img { position: absolute; inset: 0; }
-
-@media (max-width: 1000px) {
-  .project-wide { flex-direction: column; }
-  .project-wide .project-thumb { flex: none; aspect-ratio: 16 / 10; min-height: 0; }
-}
